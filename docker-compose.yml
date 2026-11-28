@@ -7,10 +7,10 @@ services:
       POSTGRES_USER: ${DB_USER}
       POSTGRES_PASSWORD: ${DB_PASSWORD}
     ports:
-      - "5433:5433"
+      - "5434:5432"
     volumes:
       - db-data:/var/lib/postgresql/data
 
 # # Uncomment if you need volumes for data persistence
-# volumes:
-#   db-data:
+volumes:
+  db-data:
